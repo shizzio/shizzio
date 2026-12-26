@@ -19,11 +19,11 @@ Self-hosted interview booking: candidates pick a time, get a calendar invite, an
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Sales & Labor Dashboard** | Daily and hourly sales, labor cost, staffing plan, actual vs. scheduled punches and payroll with tip pooling across three locations | JavaScript |
-| **Restaurant Reservation Manager** | Table requests, email replies from a dashboard, staff view, statistics and automatic data deletion | PHP |
+| **Sales & Labor Dashboard** | Daily and hourly sales, labor cost, staffing plan, actual vs. scheduled punches and payroll | JavaScript |
+| **Restaurant Reservation Manager** | Table requests, email replies from a dashboard, staff view and statistics | PHP |
 | **Restaurant Core** | The reservation features as a shared Composer package, so customer sites get updates from one place | PHP, Composer |
-| **PEWO Smart Control** | Local, read-only monitoring of a district heating station over Modbus TCP | Python |
-| **PixelFrame** | My own software for a digital photo frame, replacing the vendor app | Java |
+| **PEWO Smart Control** | Local monitoring of a district heating station over Modbus TCP | Python |
+| **PixelFrame** | My own software for a digital photo frame | Java |
 | **Home lab** | Home Assistant and other services running in Docker on a NAS | Docker, Python, Shell |
 
 ## 📈 2026
